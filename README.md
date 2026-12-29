@@ -52,6 +52,10 @@
   <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge\&logo=gnu-bash\&logoColor=white" alt="Bash" />  
 </p>
 
+<p align="center">
+  <img src="assets/tech-stack.svg" alt="技术栈占比" width="800" />
+</p>
+
 ---
 
 ## 📫 联系我
